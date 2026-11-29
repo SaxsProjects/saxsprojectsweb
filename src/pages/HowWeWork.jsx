@@ -93,7 +93,23 @@ export default function HowWeWork({ setActiveTab }) {
         })}
       </div>
 
-      <div className="glass-card" style={{ textAlign: 'center', marginTop: '4rem', padding: '3rem 1.5rem' }}>
+      <section className="glass-card" aria-labelledby="remote-heading" style={{ marginTop: '4rem', padding: '2.5rem 1.5rem' }}>
+        <h2 id="remote-heading" style={{ fontSize: '1.5rem', marginBottom: '0.75rem' }}>We work remotely, across South Africa</h2>
+        <p style={{ marginBottom: '1rem' }}>
+          SaxsProjects is a remote-first company. There is no office to visit, and you don’t pay for one. Every step above
+          happens over WhatsApp, phone calls, email and video meetings:
+        </p>
+        <ul style={{ paddingLeft: '1.25rem', lineHeight: 1.7 }}>
+          <li>Consultations by WhatsApp, phone or a video call (Google Meet).</li>
+          <li>Quotes, agreements and invoices in writing, by email.</li>
+          <li>Progress you can open on your own phone: a private preview link and short demo videos.</li>
+          <li>Designs and final work approved by you in writing before anything goes live.</li>
+          <li>Support after launch on WhatsApp and email.</li>
+        </ul>
+        <p style={{ marginTop: '1rem' }}>If your project genuinely needs an on-site visit, we arrange it with you in advance.</p>
+      </section>
+
+      <div className="glass-card" style={{ textAlign: 'center', marginTop: '2rem', padding: '3rem 1.5rem' }}>
         <h2 style={{ fontSize: '1.75rem', marginBottom: '0.75rem' }}>Ready for step one?</h2>
         <p style={{ maxWidth: '520px', margin: '0 auto 1.75rem' }}>Book a free 15-minute call or send us your project details for a fixed quote.</p>
         <button onClick={() => setActiveTab('contact')} className="neon-glow-btn">

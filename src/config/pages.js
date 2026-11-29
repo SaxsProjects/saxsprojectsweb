@@ -10,7 +10,7 @@ export const PAGES = [
     nav: true,
     title: 'SaxsProjects | Websites, Web Apps & Tech Support in South Africa',
     description:
-      'SaxsProjects builds business websites, web apps and mobile apps for South African businesses, with transparent ZAR pricing, plus tech support and learning support for students.',
+      'SaxsProjects builds business websites, web apps and mobile apps for South African businesses, with written quotes, regular demos and support after launch, plus tech support and learning support for students.',
   },
   {
     key: 'tech-solutions',
@@ -84,6 +84,13 @@ export const PAGES = [
     label: 'Terms of Service',
     title: 'Terms of Service | SaxsProjects',
     description: 'Terms that apply to quotes, payments, delivery, refunds and support for SaxsProjects services.',
+  },
+  {
+    key: 'paia',
+    path: '/paia',
+    label: 'PAIA Manual',
+    title: 'PAIA and POPIA Manual | SaxsProjects',
+    description: 'The SaxsProjects manual under section 51 of PAIA: how to request records and how we handle personal information.',
   },
   {
     key: 'dashboard',
