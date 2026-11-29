@@ -81,7 +81,7 @@ export const business = {
 
   social: {
     github: 'https://github.com/SaxsProjects',
-    facebook: 'https://www.facebook.com/profile.php?id=61590608332521',
+    facebook: 'https://www.facebook.com/saxsprojects',
     // Set to the Company Page URL once it exists; the footer hides empty links.
     linkedin: null,
   },
