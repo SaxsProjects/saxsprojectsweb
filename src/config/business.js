@@ -83,6 +83,8 @@ export const business = {
     github: 'https://github.com/SaxsProjects',
     facebook: 'https://www.facebook.com/saxsprojects',
     linkedin: 'https://www.linkedin.com/company/saxsprojects',
+    instagram: 'https://www.instagram.com/saxsprojects',
+    youtube: 'https://www.youtube.com/@saxsprojects',
   },
 
   // Canonical address of the live site (no trailing slash).
