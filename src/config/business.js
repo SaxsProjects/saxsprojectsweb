@@ -82,8 +82,7 @@ export const business = {
   social: {
     github: 'https://github.com/SaxsProjects',
     facebook: 'https://www.facebook.com/saxsprojects',
-    // Set to the Company Page URL once it exists; the footer hides empty links.
-    linkedin: null,
+    linkedin: 'https://www.linkedin.com/company/saxsprojects',
   },
 
   // Canonical address of the live site (no trailing slash).
