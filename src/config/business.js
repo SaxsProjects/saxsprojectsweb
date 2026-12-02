@@ -85,6 +85,7 @@ export const business = {
     linkedin: 'https://www.linkedin.com/company/saxsprojects',
     instagram: 'https://www.instagram.com/saxsprojects',
     youtube: 'https://www.youtube.com/@saxsprojects',
+    tiktok: 'https://www.tiktok.com/@saxsprojects',
   },
 
   // Canonical address of the live site (no trailing slash).
