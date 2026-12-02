@@ -1,6 +1,6 @@
 import { cert, getApp, getApps, initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
-import { getFirestore } from 'firebase-admin/firestore';
+import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import path from 'path';
 import fs from 'fs';
 import { fileURLToPath } from 'url';
@@ -29,7 +29,7 @@ export function loadServiceAccount() {
 
 let firebaseAdminActive = false;
 
-if (!getApps().length) {
+if (getApps().length === 0) {
   try {
     const serviceAccount = loadServiceAccount();
     if (serviceAccount) {
@@ -38,40 +38,21 @@ if (!getApps().length) {
         databaseURL: "https://saxsprojects-6a7eb.firebaseio.com"
       });
       firebaseAdminActive = true;
-      console.log('Firebase Admin SDK initialized successfully in firebase.js');
+      console.log('Firebase Admin SDK initialized.');
     } else {
       console.log('⚠️ Firebase service account not found (set FIREBASE_SERVICE_ACCOUNT or add firebase-admin-config.json). Authenticated routes will be refused in production.');
     }
   } catch (error) {
-    console.error('Error loading Firebase service account in firebase.js:', error.message);
+    console.error('Error loading Firebase service account:', error.message);
   }
 } else {
   firebaseAdminActive = true;
 }
 
-// Export the auth and firestore service instances and admin references
-export const auth = firebaseAdminActive ? getAuth() : null;
+// Auth and Firestore are only available when a service account is configured.
+export const auth = firebaseAdminActive ? getAuth(getApp()) : null;
 export const db = firebaseAdminActive ? getFirestore(getApp(), 'saxsprojects') : null;
-export { firebaseAdminActive };
-
-/**
- * Verifies the Firebase ID token and returns the UID
- * @param {string} token - The Firebase ID token from the client
- * @returns {Promise<string>} - The decoded user's UID
- */
-export async function verifyUserToken(token) {
-  if (!firebaseAdminActive || !auth) {
-    // Never trust an unverified token: without the Admin SDK there is no way to check a signature.
-    throw new Error('Authentication is not configured on this server');
-  }
-
-  try {
-    const decodedToken = await auth.verifyIdToken(token);
-    return decodedToken.uid; // This UID links to the client
-  } catch (error) {
-    throw new Error('Invalid token', { cause: error });
-  }
-}
+export { FieldValue, firebaseAdminActive };
 
 /**
  * Saves a chat message to Firestore
