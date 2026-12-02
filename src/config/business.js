@@ -15,24 +15,24 @@ export const business = {
   tradingName: 'SaxsProjects',
   tagline: 'We build digital solutions',
   shortDescription:
-    'South African software studio building business websites, web apps and mobile apps, with tech support and learning support for students.',
+    'Remote-first South African software company building business websites, web apps and mobile apps, with tech support and learning support for students.',
 
   // ---- Company registration ------------------------------------------------
   // Leave a value as null until you have it; the site hides empty fields.
   registration: {
     // Exactly as on your CIPC certificate, e.g. 'SaxsProjects (Pty) Ltd'.
-    legalName: null,
+    legalName: 'SaxsProjects (Pty) Ltd',
     // e.g. 'Private company (Pty) Ltd' or 'Sole proprietor'.
-    entityType: null,
+    entityType: 'Private company (Pty) Ltd',
     // CIPC enterprise number, e.g. '2026/123456/07'.
-    registrationNumber: null,
+    registrationNumber: '2026/941760/07',
     // SARS VAT number. Leave null if you are not VAT-registered.
     vatNumber: null,
     // Person responsible for personal information under POPIA.
     // For a small business this is usually the owner / director.
     informationOfficer: 'Phathutshedzo Mamagau',
     // Director(s) as registered with CIPC, e.g. ['Phathutshedzo Mamagau'].
-    directors: [],
+    directors: ['Phathutshedzo Mamagau'],
   },
 
   founder: {
@@ -81,8 +81,11 @@ export const business = {
 
   social: {
     github: 'https://github.com/SaxsProjects',
-    facebook: 'https://facebook.com/saxsprojects',
-    linkedin: 'https://linkedin.com/in/saxsprojects',
+    facebook: 'https://www.facebook.com/saxsprojects',
+    linkedin: 'https://www.linkedin.com/company/saxsprojects',
+    instagram: 'https://www.instagram.com/saxsprojects',
+    youtube: 'https://www.youtube.com/@saxsprojects',
+    tiktok: 'https://www.tiktok.com/@saxsprojects',
   },
 
   // Canonical address of the live site (no trailing slash).
